@@ -1,4 +1,4 @@
-# 🎓 College Assistant
+# 🎓 Smart College Assistant
 
 A Streamlit chatbot that answers student questions about **academics**, **fees**, and **general topics** — powered by [LangGraph](https://github.com/langchain-ai/langgraph), [Groq](https://groq.com/) (Llama 3.3 70B), and Retrieval-Augmented Generation (RAG) over official college PDFs.
 
